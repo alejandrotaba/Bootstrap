@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      .main-container {
+        font-family: "Trebuchet MS", sans-serif;
+        position: relative;
+        height: 200px;
+        aspect-ratio: 1.579;
+        border-radius: 1em;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 300ms ease-in;
+      }
+
+      .main-container:hover {
+        transform: rotateZ(1deg) rotateY(10deg) scale(1.1);
+        box-shadow: 0 5em 2em #111;
+      }
+
+      .border {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 1em;
+        background: linear-gradient(
+          115deg,
+          rgba(0, 0, 0, 0.33) 12%,
+          rgba(255, 255, 255, 0.33) 27%,
+          rgba(255, 255, 255, 0.33) 31%,
+          rgba(0, 0, 0, 0.33) 52%
+        );
+      }
+
+      .border:hover:after {
+        position: absolute;
+        content: " ";
+        height: 50em;
+        aspect-ratio: 1.58;
+        border-radius: 1em;
+        background: linear-gradient(
+          115deg,
+          rgba(0, 0, 0, 1) 42%,
+          rgba(255, 255, 255, 1) 47%,
+          rgba(255, 255, 255, 1) 51%,
+          rgba(0, 0, 0, 1) 52%
+        );
+        animation: rotate 4s linear infinite;
+        z-index: 1;
+        opacity: 0.05;
+        align-items: center;
+      }
+
+      .card {
+        height: 12.5em;
+        aspect-ratio: 1.586;
+        border-radius: 1em;
+        background-color: #999;
+        opacity: 0.8;
+        align-items: center;
+      }
+
+      .shadow {
+        position: relative;
+        width: 100%;
+        max-width: 1000px;
+        height: auto;
+        border-radius: 0.85em;
+        border: 1px solid #bbb;
+        box-sizing: border-box;
+        align-items: center;
+      }
+
+      @keyframes rotate {
+        0% {
+          transform: translate(-25em, -15em);
+        }
+        20% {
+          transform: translate(25em, 15em);
+        }
+        100% {
+          transform: translate(25em, 15em);
+        }
+      }
+
+      .img {
+        max-width: 100%;
+        height: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container-fluid fs-2 fw-light bg-dark text-danger text-center p-3">
+      El Rey De Las Maldiciones
+    </div>
+
+
+    <div class="container my-4">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-8 d-flex justify-content-center">
+          <img
+            src="0b5ea5db7d889f4177ca1093599641717f94c398.jpg"
+            class="img-fluid main-container shadow border card"
+            alt=""
+          />
+        </div>
+      </div>
+    </div>
+
+
+    <div class="container fs-5 fw-light text-start bg-danger p-3">
+      Ryomen Sukuna, más comúnmente conocido como Sukuna, es el antagonista
+        principal de la serie manga Jujutsu Kaisen. Apodado Rey de las
+        Maldiciones, fue el chamán más fuerte de hace mil años yactualmente una
+        encarnación de objetos malditos de grado especial. De acuerdo a la
+        leyenda, Sukuna fue un demonio con apariencia humana que existió durante
+        la era dorada del Jujutsu hace unos 1000 años, los hechiceros al
+        perfeccionar sus habilidades pudieron derrotarlo. Después de su muerte,
+        no fueron capaces de destruir su cuerpo y traspasó generaciones en forma
+        de objetos malditos, representados en un total de 20 dedos. Sin embargo,
+        años más tarde, durante el período moderno, Yuji Itadori termina en
+        posesión de un dedo y lo ingiere en un intento de ayudar a las personas
+        de su alrededor, como resultado, Sukuna logra encarnar en su cuerpo.
+    </div>
+
+  
+    <div class="container-fluid fs-2 fw-light bg-dark text-danger text-center p-3">
+      Apariencia
+    </div>
+    <div class="container my-4">
+      <div class="row g-3">
+        <div class="col-12 col-md-4 fw-light bg-danger p-3">
+           Apariencia original (Rey de las Maldiciones) Cuerpo alto y musculoso,
+        con una presencia intimidante, Cuatro brazos y dos rostros, uno en la
+        cara y otro en la parte trasera de la cabeza (según las leyendas en el
+        mundo de Jujutsu Kaisen), Su piel está cubierta de marcas negras
+        parecidas a tatuajes, Viste como un rey antiguo, con ropajes
+        tradicionales de la Era Heian, Tiene una expresión fría y arrogante,
+        típica de alguien que se sabe superior.
+        </div>
+        <div class="col-12 col-md-4 fw-light bg-black text-white p-3">
+          Cuando habita a Yuji Itadori: Usa el cuerpo de Yuji, pero su rostro
+        cambia, Ojos rasgados y rojos con pupilas negras finas, Boca adicional
+        que a veces aparece en su mejilla o torso cuando quiere hablar, Tatuajes
+        negros que recorren su cara y torso (líneas curvas y marcas simétricas),
+        Aun dentro de Yuji, se nota inmediatamente la diferencia porque su
+        mirada y sonrisa son más crueles,
+        </div>
+        <div class="col-12 col-md-4 fw-light bg-light text-dark p-3">
+          Cuando toma el cuerpo de Megumi Se ve como Megumi, pero con la
+        transformación maldita, Sus ojos se vuelven como los de Sukuna, El
+        patrón de tatuajes negros cubre su rostro y cuerpo, Su expresión cambia
+        a una mucho más siniestra,
+        </div>
+      </div>
+    </div>
+
+
+    <div class="container-fluid fs-2 fw-light bg-dark text-danger text-center p-3">
+      Personalidad
+    </div>
+    <div class="container fs-5 fw-light text-start bg-danger p-3">
+       Sukuna posee un espíritu libre que solo guía del placer, y dada su
+      personalidad sádica, le gusta y disfruta inmensamente del sufrimiento de
+      los demás. Es codicioso y siempre quiere mantener el control de la
+      situación sin preocuparse por las consecuencias. Asegura no tener interés
+      alguno en su recipiente, Yuji Itadori, pero se niega rotundamente a que
+      alguien intente matarlo, ya que, hacer eso, significa interponerse entre
+      sus planes. Considera inmediatamente aburrido a todo aquel que no cumpla
+      con sus expectativas en base a fuerza o habilidades físicas.
+      Constantemente critica a su recipiente por lo débil e incompetente que es
+      con sus habilidades, incluso, llega a molestarse cuando pierde contra un
+      oponente que él considera más débil que Itadori. Por otro lado, si se
+      encuentra con alguien fuerte y que sea capaz de entretenerlo lo
+      suficiente, suele halagar las habilidades de su oponente. Aunque le gusta
+      matar humanos, especialmente niños débiles y mujeres llenas de vitalidad,
+      posee un lado astuto que suele usar a su favor. Por ejemplo, durante su
+      enfrentamiento contra Megumi Fushiguro, arrancó el corazón de su
+      recipiente para evitar que éste realizara el cambio de cuerpo de manera
+      exitosa. Sukuna se considera a sí mismo por encima de humanos, hechiceros,
+      maldiciones y usuarios malditos. Su actitud es similar al de un rey tirano
+      arrogante y, como tal, constantemente trata a los demás como sus
+      inferiores y les da órdenes dado que se siente en el derecho de hacerlo.
+      Sukuna posee un aura intimidante e inspira terror a todo el mundo. Él no
+      duda en intimidar y amenazar a los que están a su alrededor para que éstos
+      hagan lo que él les ordene. En Shibuya, apenas despertó y tomó el control
+      de su cuerpo recipiente, amenazó a Jogo, Mimiko y a Nanako para que se
+      arrodillaran ante él. También amenazó a todos los humanos presentes,
+      diciendo que si se movían sin su permiso, los mataría a todos sin dudarlo.
+    </div>
+
+    <!-- Poder -->
+    <div class="container-fluid fs-2 fw-light bg-dark text-danger text-center p-3">
+      Poder
+    </div>
+    <div class="container fs-5 fw-light text-start bg-danger p-3">
+      Nivel de poder Es el hechicero/maldición más fuerte jamás visto. Su
+      Dominio Expandido, Santuario Malévolo, no necesita cerrarse, lo que
+      significa que cualquiera en un radio enorme queda atrapado por su ataque
+      ineludible. Domina técnicas de corte capaces de afectar incluso al espacio
+      mismo (Cleave y Dismantle). Su resistencia y regeneración son casi
+      infinitas.
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
